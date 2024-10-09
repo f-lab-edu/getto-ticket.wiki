@@ -10,3 +10,4 @@
 ‘로또 복권’의 개요를 따라 이름 짓게 되었습니다.<br>
 
 겟또 티켓의 이야기가 궁금하시다면..
+[더보기](https://github.com/f-lab-edu/getto-ticket)
